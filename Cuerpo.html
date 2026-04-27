@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Control - Dirección Compras</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <i class="fas fa-bars"></i>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#" class="nav-item"><i class="far fa-star"></i> Favorites</a>
+            <a href="#" class="nav-item"><i class="fas fa-chart-pie"></i> Gastos</a>
+            <a href="#" class="nav-item"><i class="fas fa-balance-scale"></i> Finanzas</a>
+            <a href="#" class="nav-item"><i class="fas fa-university"></i> Tesorería</a>
+            <a href="#" class="nav-item"><i class="fas fa-project-diagram"></i> Proyectos</a>
+            <a href="#" class="nav-item"><i class="fas fa-minus-circle"></i> CxP</a>
+            <a href="#" class="nav-item"><i class="fas fa-plus-circle"></i> CxC</a>
+            <a href="#" class="nav-item"><i class="fas fa-sign-out-alt"></i> Ventas</a>
+            <a href="#" class="nav-item"><i class="fas fa-shopping-cart"></i> Compras</a>
+            <a href="#" class="nav-item"><i class="fas fa-boxes"></i> Inventarios</a>
+            <a href="#" class="nav-item"><i class="fas fa-cog"></i> Configuración</a>
+            <a href="#" class="nav-item active"><i class="fas fa-th-large"></i> Dashboards</a>
+            <a href="#" class="nav-item"><i class="fas fa-ellipsis-h"></i> More Items</a>
+        </nav>
+        <div class="sidebar-footer">
+            <i class="fas fa-chevron-left"></i>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        
+        <header class="main-header">
+            <h1 class="header-title">Dirección Compras <i class="fas fa-star"></i></h1>
+            <div class="header-tools">
+                <span>DESIGN</span>
+                <span>TOOLS <i class="fas fa-chevron-down"></i></span>
+            </div>
+        </header>
+
+        <div class="dashboard-container">
+            
+            <div class="card green">
+                <i class="fas fa-flag card-icon"></i>
+                <div class="card-title">Sugerencias de Compra</div>
+                <div class="card-value">4</div>
+                <div class="card-more">More Details</div>
+                <i class="fas fa-chevron-right card-arrow"></i>
+            </div>
+
+            <div class="card red">
+                <i class="far fa-clock card-icon"></i>
+                <div class="card-title">Recepciones Atrasadas</div>
+                <div class="card-value">3</div>
+                <div class="card-more">More Details</div>
+                <i class="fas fa-chevron-right card-arrow"></i>
+            </div>
+
+            <div class="card blue">
+                <i class="far fa-folder card-icon"></i>
+                <div class="card-title">Compras en Proceso</div>
+                <div class="card-value">3</div>
+                <div class="card-more">More Details</div>
+                <i class="fas fa-chevron-right card-arrow"></i>
+            </div>
+
+            <div class="card green">
+                <i class="far fa-square card-icon"></i>
+                <div class="card-title">Compras por Aprobar</div>
+                <div class="card-value">0</div>
+                <div class="card-more">More Details</div>
+                <i class="fas fa-chevron-right card-arrow"></i>
+            </div>
+
+            <div class="card blue card-trend">
+                <i class="fas fa-arrow-up trend-icon"></i>
+                <div class="trend-data">
+                    <div class="trend-value">1.05M</div>
+                    <div class="trend-stats">
+                        <span>+39 %</span>
+                        <span>3.81M</span>
+                    </div>
+                </div>
+                <div class="card-more">More Details</div>
+                <div class="trend-label">Tendencia de Compra</div>
+                <i class="fas fa-chevron-right card-arrow"></i>
+            </div>
+
+            <div class="charts-container">
+                
+                <div class="chart-box">
+                    <div class="chart-header">
+                        <i class="fas fa-redo"></i>
+                        Artículos de Baja Rotación (90 días de ventas / inventario actual)
+                    </div>
+                    <div class="chart-canvas" id="chartBajaRotacion">
+                        <div class="y-axis-labels">
+                            <span class="y-axis-label">0.00</span>
+                            <span class="y-axis-label">0.04</span>
+                            <span class="y-axis-label">0.08</span>
+                            <span class="y-axis-label">0.12</span>
+                        </div>
+                        </div>
+                </div>
+
+                <div class="chart-box">
+                    <div class="chart-header">
+                        <i class="fas fa-sync"></i>
+                        Artículos de Alto Volumen de Negocio (90 días de ventas / inventario actual)
+                    </div>
+                    <div class="chart-canvas" id="chartAltoVolumen">
+                        <div class="y-axis-labels">
+                            <span class="y-axis-label">0</span>
+                            <span class="y-axis-label">5</span>
+                            <span class="y-axis-label">10</span>
+                            <span class="y-axis-label">15</span>
+                            <span class="y-axis-label">20</span>
+                            <span class="y-axis-label">25</span>
+                        </div>
+                        </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="Javascript.js"></script>
+</body>
+</html>
